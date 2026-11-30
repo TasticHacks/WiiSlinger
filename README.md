@@ -17,8 +17,8 @@ The WiiSlinger project is our unified effort at organizing the files and guidanc
 	*	https://www.amazon.com/dp/B00S2N2Q4U
 * Raspberry Pi 5 16GB RAM, running RetroPie v4.8.10
 	*	https://www.amazon.com/dp/B0DSPYPKRG
+	*	Linux rasppi5new2bookworm 6.12.47+rpt-rpi-v8  #1 SMP PREEMPT Debian 1:6.12.47-1+r                                                                                                      pt1~bookworm (2025-09-16) aarch64
 * Dolphin Emulator: 09a0e95
-* Linux rasppi5new2bookworm 6.12.47+rpt-rpi-v8  #1 SMP PREEMPT Debian 1:6.12.47-1+r                                                                                                      pt1~bookworm (2025-09-16) aarch64
 
 <br>
 
