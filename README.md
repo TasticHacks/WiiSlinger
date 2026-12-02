@@ -57,5 +57,10 @@ This diagram illustrates the connections for our RetroPie setup on the Raspberry
 			*	`/dev/nvme0n1:`
 			*	`Timing O_DIRECT disk reads: 2504 MB in  3.00 seconds = 834.31 MB/sec`
 * Dolphin Emulator: `09a0e95`
+* Supermodel3 - Emulator - Package Info:
+	*	https://github.com/DirtBagXon/model3emu-code-sinden.git
+	*	Commit: 6ae0cf2f237586c4a3cc791514ec1b0f3cd4c56c
+	*	Date: 2026-02-08T05:34:36+00:00
+	*	Build Date: 2026-04-24T08
 
 
