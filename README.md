@@ -26,7 +26,7 @@ The WiiSlinger project is our unified effort at organizing the files and guidanc
 <br>
 
 ## 🖧 Hardware Connections:
-For the hardware, you’ll need **2** [Wiimote controllers](https://www.amazon.com/dp/B07N4CJNYG) and **2** [Mayflash Dolphinbar](https://www.amazon.com/dp/B00HZWEB740) receivers set to **<ins>“Mode 2”</ins>** (one dedicated to each Wiimote).  Note, I recommend using an official Wii Wiimote (which will have the “Wii” logo at the bottom on the controller).  I’ve heard generic Wiimote hardware copies tend to be problematic.  
+For the hardware, you’ll need **2** [Wiimote controllers](https://www.amazon.com/dp/B07N4CJNYG) and **2** [Mayflash Dolphinbar](https://www.amazon.com/dp/B00HZWEB740) receivers set to **"<ins>Mode 2</ins>"** (one dedicated to each Wiimote).  Note, I recommend using an official Wii Wiimote (which will have the “Wii” logo at the bottom on the controller).  I’ve heard generic Wiimote hardware copies tend to be problematic.  
 
 This diagram illustrates the connections for our RetroPie setup on the Raspberry Pi 5.  Note, I also use [8bitdo’s SN30 Pro controllers](https://www.amazon.com/dp/B0CSP6TTJJ?th=1) as my primary controller for retrogaming.
 
@@ -62,5 +62,9 @@ This diagram illustrates the connections for our RetroPie setup on the Raspberry
 	*	Commit: 6ae0cf2f237586c4a3cc791514ec1b0f3cd4c56c
 	*	Date: 2026-02-08T05:34:36+00:00
 	*	Build Date: 2026-04-24T08
-
+* Dreamcast - lr-flycast-dev - Package Info:
+  	*	https://github.com/flyinghead/flycast.git
+	*	Commit: ad03e10c16a70b289f29bb10112857961125b4e6
+	*	Date: 2026-04-07T11:55:42+02:00
+	*	Build Date: 2026-04-07T13:02:22-07:00
 
