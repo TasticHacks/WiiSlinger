@@ -34,9 +34,11 @@ The WiiSlinger project is our unified effort at organizing the files and guidanc
 ## 🖧 Hardware Connections:
 For the hardware, you’ll need **2** [Wiimote controllers](https://www.amazon.com/dp/B07N4CJNYG) and **2** [Mayflash Dolphinbar](https://www.amazon.com/dp/B00HZWEB740) receivers set to **"<ins>Mode 2</ins>"** (one dedicated to each Wiimote).  Note, I recommend using an official Wii Wiimote (which will have the “Wii” logo at the bottom on the controller).  I’ve heard generic Wiimote hardware copies tend to be problematic.  
 
+* <img src="images/WiiSlinger-Hardware-1.png" width="50%" />
+
 This diagram illustrates the connections for our RetroPie setup on the Raspberry Pi 5.  Note, I also use [8bitdo’s SN30 Pro controllers](https://www.amazon.com/dp/B0CSP6TTJJ?th=1) as my primary controller for retrogaming.
 
-<img src="images/WiiSlinger-Hardware-Diagram-1.png" width="70%" />
+* <img src="images/WiiSlinger-Hardware-Diagram-1.png" width="70%" />
 
 <br>
 
