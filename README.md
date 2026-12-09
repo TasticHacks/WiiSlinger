@@ -13,13 +13,19 @@ The WiiSlinger project is our unified effort at organizing the files and guidanc
 
 <p align="left">
   <a href="https://youtu.be/ZjVfbUqzssE">
-    <img src="images/YouTube-WiiSlinger-Intro-Thumb-1a.png" width="32%" />
+    <img src="images/YouTube-WiiSlinger-Intro-Thumb-1a.png" width="40%" />
   </a>
   <a href="https://youtu.be/a0u_GCxL2fE">
-    <img src="images/YouTube-WiiSlinger-Wii_Games-1b.png" width="32%" />
+    <img src="images/YouTube-WiiSlinger-Wii_Games-1b.png" width="40%" />
   </a>
+</p>
+  
+<p align="left">
   <a href="https://youtu.be/GOU1QKnA2sQ">
-    <img src="images/YouTube-WiiSlinger-SegaModel3-Thumb-1a.png" width="32%" />
+    <img src="images/YouTube-WiiSlinger-SegaModel3-Thumb-1a.png" width="40%" />
+  </a>
+  <a href="https://youtu.be/vNdVtprZI5Q">
+    <img src="images/YouTube-WiiSlinger-Dreamcast-Thumb-1.png" width="40%" />
   </a>
 </p>
 
